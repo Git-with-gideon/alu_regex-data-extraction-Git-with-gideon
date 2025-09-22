@@ -1,41 +1,65 @@
-### **Project Overview**
+# Regex Data Extraction
 
-[cite\_start]This project, titled "ALU Regex Data Extraction," is a solution to the "Formative One - Regex Onboarding Hackathon" assignment[cite: 2, 3]. [cite\_start]The goal is to develop a Python application that uses Regular Expressions (Regex) to accurately validate and extract specific data types from text strings[cite: 29]. [cite\_start]The application provides an interactive command-line interface, allowing a user to select a data type and test its validation with a provided input[cite: 31]. [cite\_start]The project focuses on creating robust Regex patterns that handle various formats and edge cases to ensure data integrity[cite: 74].
+## Project Overview
 
------
+This is an individual assignment for the Formative One - Regex Onboarding Hackathon. As a junior full-stack developer, I've created a web application that aggregates data from various sources. This project utilizes the raw power of regular expressions to efficiently extract specific data types from hundreds of pages of text. The repository contains a Python script that validates different data formats, demonstrating the ability to handle various data types and edge cases.
 
-### **Implemented Data Types**
+---
 
-[cite\_start]I have implemented at least four of the eight required data type validations[cite: 32]. My solution includes:
+## Features Implemented
 
-  * [cite\_start]**Email addresses:** The Regex pattern can validate common email formats, such as `user@example.com` and `firstname.lastname@company.co.uk`[cite: 34, 35].
-  * [cite\_start]**URLs:** The pattern successfully identifies URLs with different structures, including `https://www.example.com` and those with subdomains or paths like `https://subdomain.example.org/page`[cite: 37, 38].
-  * [cite\_start]**Phone numbers:** The solution handles a variety of phone number formats, including `(123) 456-7890`, `123-456-7890`, and `123.456.7890`[cite: 40, 41, 42].
-  * [cite\_start]**Hashtags:** The pattern correctly validates hashtags, whether they are single-word (`#example`) or contain multiple words with camel casing (`#ThisIsAHashtag`)[cite: 54, 55].
+The assignment required the implementation of at least four of the following data extractions. This project includes a command-line interface for validating these data formats:
 
------
+* **Email Addresses:** Validates email formats like `user@example.com` and `firstname.lastname@company.co.uk`.
+* **URLs:** Validates URLs such as `https://www.example.com` and `https://subdomain.example.org/page`.
+* **Phone Numbers:** Validates various phone number formats, including `(123) 456-7890`, `123-456-7890`, and `123.456.7890`.
+* **Credit Card Numbers:** Validates credit card formats like `1234 5678 90123456` and `1234-5678-9012-3456`.
+* **Time:** Validates time in both 24-hour (`14:30`) and 12-hour (`2:30 PM`) formats.
+* **HTML Tags:** Validates HTML tags like `<p>`, `<div class="example">`, and `<img src="image.jpg" alt="description">`.
+* **Hashtags:** Validates hashtags such as `#example` and `#ThisIsAHashtag`.
+* **Currency Amounts:** Validates currency amounts like `$19.99` and `$1,234.56`.
 
-### **Setup and Running Instructions**
+---
 
-To run this project, you need a basic Python environment on your machine.
+## Requirements
 
-**Prerequisites:**
+* **Python 3.x:** This project is implemented in Python.
+* **`re` module:** The built-in Python `re` module is used for regular expression operations.
+* **GitHub Repository:** The project is hosted on GitHub under the name `alu_regex-data-extraction-Git-with-gideon`, with the account created using your ALU email address.
 
-  * Python 3.x installed.
+---
 
-**Setup:**
+## How to Use the Script
 
-1.  **Clone the Repository:** Open your terminal and clone the GitHub repository with the following command:
-    ```bash
-    git clone https://github.com/Git-with-gideon/alu_regex-data-extraction-Git-with-gideon.git
-    ```
-2.  **Navigate to the Project Directory:** Change your current directory to the cloned repository:
-    ```bash
-    cd alu_regex-data-extraction-Git-with-gideon
-    ```
-    Your project folder should now contain the `regex.py` file.
-3.  **Run the Script:** Execute the Python script using the following command:
-    ```bash
-    python regex.py
-    ```
-4.  **Use the Validator:** The program will present a menu of data types to validate. Enter your choice (1-8) and then the string you want to validate. The program will tell you if the input is valid or invalid. [cite\_start]You can continue validating different types until you choose to exit[cite: 74].
+1. Clone this repository: `git clone https://github.com/Git-with-gideon/alu_regex-data-extraction-Git-with-gideon.git`
+2. Navigate to the project directory: `cd alu_regex-data-extraction-{YourUsername}`
+3. Run the script from your terminal: `python regex_validator.py`
+4. Follow the on-screen prompts to select a validation type and enter a string.
+5. The script will tell you whether the input is valid or not.
+
+### Code and Repository Quality
+
+* **Code Quality:** The code is clean, readable, and well-documented to explain the logic behind the regex patterns and functions.
+* **README:** This file provides a detailed overview of the project and setup instructions.
+* **Test Cases:** The repository includes sample inputs and their corresponding outputs to demonstrate the functionality of the regex solutions.
+
+---
+
+## Regular Expression Patterns
+
+The script uses the following regular expression patterns for validation:
+
+* **Email:** `r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'`
+* **URL:** `r'^(https?:\/\/(?:www\.|(?!www))[a-zA-Z0-9][a-zA-Z0-9-]+[a-zA-Z0-9]\.[^\s]{2,}|www\.[a-zA-Z0-9][a-zA-Z0-9-]+[a-zA-Z0-9]\.[^\s]{2,}|https?:\/\/[a-zA-Z0-9]+\.[^\s]{2,}|[a-zA-Z0-9]+\.[^\s]{2,})$'`
+* **Phone Number:** `r'^\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$'`
+* **Credit Card:** `r'^\d{4}[- ]?\d{4}[- ]?\d{4}[- ]?\d{4}$'`
+* **Time:** `r'^(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$|^(?:1[0-2]|0?[1-9]):[0-5]\d(?::[0-5]\d)?\s?(?:am|pm)$'`
+* **HTML Tag:** `r'^<([a-z]+)([^>]*)>(.*?)<\/\1>$|^<([a-z]+)([^>]*)\/>$'`
+* **Hashtag:** `r'^#([a-zA-Z0-9_]+)$'`
+* **Currency:** `r'^\$?\d{1,3}(?:,?\d{3})*(?:\.\d{2})?$'`
+
+---
+
+## Author
+
+* **Erioluwa Gideon Olowoyo**: Full-stack developer in training.
