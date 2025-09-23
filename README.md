@@ -33,9 +33,12 @@ The assignment required the implementation of at least four of the following dat
 
 1. Clone this repository: `git clone https://github.com/Git-with-gideon/alu_regex-data-extraction-Git-with-gideon.git`
 2. Navigate to the project directory: `cd alu_regex-data-extraction-Git-with-gideon`
-3. Run the script from your terminal: `python regex_validator.py`
+3. Run the script from your terminal: `python main.py` or `python3 main.py`
 4. Follow the on-screen prompts to select a validation type and enter a string.
 5. The script will tell you whether the input is valid or not.
+
+## And for test_cases.py
+There are predefined inputs, and the functions will run on a predefined set of inputs
 
 ### Code and Repository Quality
 
@@ -43,6 +46,24 @@ The assignment required the implementation of at least four of the following dat
 * **README:** This file provides a detailed overview of the project and setup instructions.
 * **Test Cases:** The repository includes sample inputs and their corresponding outputs to demonstrate the functionality of the regex solutions.
 
+---
+
+## Example Output for main.py
+
+```
+-------------------------------------
+Welcome to the Regex Data Validator!
+Select a data type to validate:
+1. Email Addresses
+2. URLs
+3. Phone Numbers
+4. Hashtags
+5. Currency Amounts
+6. Exit
+-------------------------------------
+Enter your choice (1-6):
+
+```
 ---
 
 ## Regular Expression Patterns
