@@ -32,7 +32,7 @@ The assignment required the implementation of at least four of the following dat
 ## How to Use the Script
 
 1. Clone this repository: `git clone https://github.com/Git-with-gideon/alu_regex-data-extraction-Git-with-gideon.git`
-2. Navigate to the project directory: `cd alu_regex-data-extraction-{YourUsername}`
+2. Navigate to the project directory: `cd alu_regex-data-extraction-Git-with-gideon`
 3. Run the script from your terminal: `python regex_validator.py`
 4. Follow the on-screen prompts to select a validation type and enter a string.
 5. The script will tell you whether the input is valid or not.
@@ -62,4 +62,4 @@ The script uses the following regular expression patterns for validation:
 
 ## Author
 
-* **Erioluwa Gideon Olowoyo**: Full-stack developer in training.
+* **Erioluwa Gideon Olowoyo** : Full-stack developer in training.
